@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  dotnet:
+    name: Testes .NET
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Restaurar dependências
+        run: dotnet restore Fiscal.sln
+      - name: Compilar
+        run: dotnet build Fiscal.sln --configuration Release --no-restore
+      - name: Testes .NET
+        run: dotnet test Fiscal.sln --configuration Release --no-build
+
+  exemplos:
+    name: Validar exemplos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar exemplos em Python
+        run: python scripts/validar_exemplos.py
+
+  compose:
+    name: Docker Compose
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar arquivo de ambiente
+        run: cp .env.example .env
+      - name: Validar Docker Compose
+        run: docker compose config --quiet
