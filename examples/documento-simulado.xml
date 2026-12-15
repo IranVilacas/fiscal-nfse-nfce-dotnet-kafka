@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DocumentoFiscalSimulado tipo="NFSe" versao="simulacao-1.0">
+  <Numero>000001001</Numero>
+  <ProtocoloSimulado>SIM202612151000001001</ProtocoloSimulado>
+  <DataEmissao>2026-12-15T10:00:00-03:00</DataEmissao>
+  <Emitente>
+    <Cnpj>11222333000181</Cnpj>
+  </Emitente>
+  <Destinatario>
+    <Documento>52998224725</Documento>
+  </Destinatario>
+  <Servico>
+    <MunicipioIbge>3304557</MunicipioIbge>
+    <CodigoServico>17.01</CodigoServico>
+    <AliquotaIss>5.00</AliquotaIss>
+  </Servico>
+  <Itens>
+    <Item>
+      <Descricao>Consultoria de sustentação</Descricao>
+      <Quantidade>10</Quantidade>
+      <ValorUnitario>150.00</ValorUnitario>
+    </Item>
+  </Itens>
+  <Valores>
+    <Desconto>0.00</Desconto>
+    <ValorTotal>1500.00</ValorTotal>
+    <ValorImposto>75.00</ValorImposto>
+  </Valores>
+</DocumentoFiscalSimulado>

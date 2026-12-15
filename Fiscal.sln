@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{263E2B59-5C72-4956-8945-C19DDBB3F895}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fiscal.Api", "src\Fiscal.Api\Fiscal.Api.csproj", "{B8EF1933-34F9-4780-B891-DA725E2A23DB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C7CED3BB-DA9C-4845-89FA-21578A24D459}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fiscal.Tests", "tests\Fiscal.Tests\Fiscal.Tests.csproj", "{C9E426EE-3460-459E-B48D-C1A297FE2274}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B8EF1933-34F9-4780-B891-DA725E2A23DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8EF1933-34F9-4780-B891-DA725E2A23DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8EF1933-34F9-4780-B891-DA725E2A23DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8EF1933-34F9-4780-B891-DA725E2A23DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9E426EE-3460-459E-B48D-C1A297FE2274}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9E426EE-3460-459E-B48D-C1A297FE2274}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9E426EE-3460-459E-B48D-C1A297FE2274}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9E426EE-3460-459E-B48D-C1A297FE2274}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B8EF1933-34F9-4780-B891-DA725E2A23DB} = {263E2B59-5C72-4956-8945-C19DDBB3F895}
+		{C9E426EE-3460-459E-B48D-C1A297FE2274} = {C7CED3BB-DA9C-4845-89FA-21578A24D459}
+	EndGlobalSection
+EndGlobal

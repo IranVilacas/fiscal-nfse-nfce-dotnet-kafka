@@ -1,0 +1,15 @@
+{
+  "tipo": "NFSe",
+  "emitenteCnpj": "11.222.333/0001-81",
+  "destinatarioDocumento": "529.982.247-25",
+  "municipioIbge": "3304557",
+  "codigoServico": "17.01",
+  "aliquotaPercentual": 5,
+  "desconto": 0,
+  "valorTotalInformado": 1500.00,
+  "dataEmissao": "2026-12-15T10:00:00-03:00",
+  "itens": [
+    { "descricao": "Consultoria de sustentação", "quantidade": 10, "valorUnitario": 150.00 }
+  ],
+  "idempotencyKey": "exemplo-nfse-1"
+}

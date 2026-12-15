@@ -1,0 +1,21 @@
+{
+  "tipo": "NFCe",
+  "emitenteCnpj": "11.222.333/0001-81",
+  "destinatarioDocumento": null,
+  "municipioIbge": null,
+  "codigoServico": null,
+  "aliquotaPercentual": 18,
+  "desconto": 5.00,
+  "valorTotalInformado": 95.00,
+  "dataEmissao": "2026-12-15T10:00:00-03:00",
+  "itens": [
+    {
+      "descricao": "Produto de exemplo",
+      "quantidade": 2,
+      "valorUnitario": 50.00,
+      "ncm": "85171231",
+      "cfop": "5102"
+    }
+  ],
+  "idempotencyKey": "exemplo-nfce-1"
+}
