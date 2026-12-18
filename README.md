@@ -157,3 +157,14 @@ scripts/           smoke test e validador de exemplos (Python)
 ## Licença
 
 Uso educacional/portfólio.
+
+---
+<!-- marca-iran-vilacas -->
+### ✦ Marca do autor
+
+<p align="center"><img src="https://raw.githubusercontent.com/IranVilacas/IranVilacas/main/assets/marca-iran.jpg" alt="Marca de Iran Vilacas" width="420"></p>
+
+**Iran Vilacas** — Analista de Desenvolvimento Jr. | Sistemas de Informação  
+[GitHub](https://github.com/IranVilacas) · [LinkedIn](https://www.linkedin.com/in/iran-vilacas-0ba99320a/) · Rio das Ostras/RJ, Brasil
+
+> Construído com curiosidade, código e persistência. — **Iran Vilacas**
